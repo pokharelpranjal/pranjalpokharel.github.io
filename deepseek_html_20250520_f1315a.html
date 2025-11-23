@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pranjal Pokharel | Data Engineer & Analyst</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Roboto+Mono:wght@300;400&display=swap" rel="stylesheet">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>PRANJAL POKHAREL</h1>
+            <p class="subtitle">Data Engineer & Analyst · Computer Information Technology Student</p>
+            <div class="contact-info">
+                <span>pokharelpranjal15@gmail.com</span>
+                <span>Cincinnati, Ohio</span>
+                <span>513-538-7466</span>
+            </div>
+        </div>
+        <div class="data-visualization" id="header-viz"></div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#leadership">Leadership</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#data-demo">Data Demo</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- ABOUT -->
+        <section id="about" class="card">
+            <h2>About Me</h2>
+            <p>
+                I am a Computer Information Technology student with a minor in Computer Science at Northern Kentucky University,
+                currently working as a Data Engineer & Analyst Co-Op at Greater Cincinnati Water Works. I enjoy building
+                end-to-end data solutions—from ingestion and modeling in lakehouse/warehouse environments to dashboards and
+                machine learning models that turn raw data into actionable insights. My experience spans Microsoft Fabric,
+                SQL Server, Python, and modern analytics tools, and I’m always looking for opportunities to solve real-world
+                problems with data.
+            </p>
+            
+            <div class="stats-container">
+                <div class="stat-card">
+                    <div class="stat-value" id="projects-count">0</div>
+                    <div class="stat-label">Projects & Hackathons</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="languages-count">0</div>
+                    <div class="stat-label">Programming Languages</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value" id="datasets-count">0</div>
+                    <div class="stat-label">Datasets Analyzed & Modeled</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="card">
+            <h2>Technical Skills</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>Programming</h3>
+                    <div class="skill-bars">
+                        <div class="skill" data-level="90">Python</div>
+                        <div class="skill" data-level="85">SQL</div>
+                        <div class="skill" data-level="80">Java</div>
+                        <div class="skill" data-level="80">JavaScript</div>
+                        <div class="skill" data-level="70">R</div>
+                        <div class="skill" data-level="75">GD Script</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Data & Analytics Tools</h3>
+                    <div class="skill-bars">
+                        <div class="skill" data-level="90">Microsoft Fabric</div>
+                        <div class="skill" data-level="85">SQL Server (SSMS)</div>
+                        <div class="skill" data-level="80">MySQL & Oracle SQL Developer</div>
+                        <div class="skill" data-level="85">Power BI</div>
+                        <div class="skill" data-level="75">STATA</div>
+                        <div class="skill" data-level="85">Pandas & Scikit-learn</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Other Technologies</h3>
+                    <div class="skill-bars">
+                        <div class="skill" data-level="80">Azure Data Factory</div>
+                        <div class="skill" data-level="80">Flask</div>
+                        <div class="skill" data-level="75">React</div>
+                        <div class="skill" data-level="80">SharePoint</div>
+                        <div class="skill" data-level="85">MS Excel & MS Word</div>
+                        <div class="skill" data-level="70">Godot Engine</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section id="experience" class="card">
+            <h2>Professional Experience</h2>
+            <div class="timeline">
+                <!-- GCWW -->
+                <div class="timeline-item">
+                    <div class="timeline-date">Aug 2025 - Present</div>
+                    <div class="timeline-content">
+                        <h3>Data Engineer & Analyst Co-Op</h3>
+                        <h4>Greater Cincinnati Water Works</h4>
+                        <ul>
+                            <li>Planned and operated enterprise-scale data lakehouse and warehouse systems using a medallion (bronze–silver–gold) architecture for ingestion, cleaning, and reporting.</li>
+                            <li>Constructed and automated batch and near real-time data pipelines to migrate legacy reports into Microsoft Fabric.</li>
+                            <li>Processed and optimized large datasets in SQL Server Management Studio (e.g., U.S. Census data with 70+ tables) to derive KPIs for water systems and capital planning.</li>
+                            <li>Developed APIs, models, and dashboards to transform raw data (e.g., water quality, fiscal project spending) into actionable KPIs for decision-makers.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Oracle Antiques -->
+                <div class="timeline-item">
+                    <div class="timeline-date">Feb 2025 - Jul 2025</div>
+                    <div class="timeline-content">
+                        <h3>IT & Data Analyst Assistant</h3>
+                        <h4>Oracle Antiques</h4>
+                        <ul>
+                            <li>Optimized digital workflows by automating repetitive tasks and improving file-sharing using SharePoint and Excel macros.</li>
+                            <li>Built and maintained SQL databases for inventory and sales tracking to centralize business data.</li>
+                            <li>Created Tableau-style dashboards (via BI tools) to visualize sales performance, identify high and low performing products, and support purchasing decisions.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Desk Assistant -->
+                <div class="timeline-item">
+                    <div class="timeline-date">Apr 2024 - Present</div>
+                    <div class="timeline-content">
+                        <h3>Desk Assistant</h3>
+                        <h4>University Housing, Northern Kentucky University</h4>
+                        <ul>
+                            <li>Served as a primary contact for residents’ concerns, conducting regular check-ins and providing information and support.</li>
+                            <li>Demonstrated strong customer service skills by handling situations professionally, ensuring resident safety, and maintaining a calm, approachable presence.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Game Dev Intern -->
+                <div class="timeline-item">
+                    <div class="timeline-date">Sept 2021 - Jun 2022</div>
+                    <div class="timeline-content">
+                        <h3>Game Development Intern</h3>
+                        <h4>Sarbham Technology, Nepal</h4>
+                        <ul>
+                            <li>Developed and deployed multiple 2D and 3D games using the Godot Engine and GD Script.</li>
+                            <li>Optimized gameplay experience for titles like <em>Fish Temp</em>, focusing on performance tuning, UI responsiveness, and debugging across devices.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="card">
+            <h2>Projects & Relevant Experience</h2>
+            <div class="projects-grid">
+                <!-- Customer Churn -->
+                <div class="project-card">
+                    <h3>Customer Churn Analysis</h3>
+                    <p><strong>May 2025</strong></p>
+                    <ul>
+                        <li>Analyzed a Telco churn dataset (7,000+ records) using Python, SQL, and Power BI to uncover key churn drivers.</li>
+                        <li>Built interactive dashboards to highlight KPIs such as contract type, tenure, and customer support interactions for retention strategies.</li>
+                        <li>Cleaned and encoded data and built logistic regression and decision tree models achieving ~86% accuracy.</li>
+                    </ul>
+                    <div class="tech-tags">
+                        <span>Python</span>
+                        <span>SQL</span>
+                        <span>Power BI</span>
+                        <span>Machine Learning</span>
+                    </div>
+                </div>
+
+                <!-- Fund Finder -->
+                <div class="project-card">
+                    <h3>Fund Finder (Unclaimed Funds App)</h3>
+                    <p><strong>Nov 2024</strong></p>
+                    <ul>
+                        <li>Built a semi-functional app to locate and notify individuals with unclaimed funds using Ohio’s Hamilton County data (10,000+ records).</li>
+                        <li>Developed Python scripts to match unclaimed funds records with publicly available social media data using fuzzy string matching and geolocation filters.</li>
+                        <li>Integrated communication workflows via Tweepy, SMTPlib, and Twilio to test outreach via email, SMS, and social media.</li>
+                    </ul>
+                    <div class="tech-tags">
+                        <span>Python</span>
+                        <span>APIs</span>
+                        <span>Data Matching</span>
+                        <span>Automation</span>
+                    </div>
+                </div>
+
+                <!-- Real Estate -->
+                <div class="project-card">
+                    <h3>Real Estate Listings Tracker</h3>
+                    <p><strong>Jul 2024</strong></p>
+                    <ul>
+                        <li>Automated extraction of real estate listings from Zillow using Selenium, Scrapy, and Pandas.</li>
+                        <li>Designed a relational database schema to store property metadata and querying workflows with SQL.</li>
+                        <li>Performed regression modeling on price trends using STATA to explore drivers of listing prices.</li>
+                    </ul>
+                    <div class="tech-tags">
+                        <span>Python</span>
+                        <span>Selenium</span>
+                        <span>Scrapy</span>
+                        <span>STATA</span>
+                    </div>
+                </div>
+
+                <!-- Car Sales ML -->
+                <div class="project-card">
+                    <h3>Car Sales Dataset for Machine Learning</h3>
+                    <p><strong>May 2023</strong></p>
+                    <ul>
+                        <li>Implemented a data pipeline using Python and Pandas to scrape, clean, and preprocess large car sales datasets.</li>
+                        <li>Applied Scikit-learn to develop and evaluate machine learning models for price prediction.</li>
+                        <li>Set up a pipeline to automate predictions and track model performance over time.</li>
+                    </ul>
+                    <div class="tech-tags">
+                        <span>Python</span>
+                        <span>Pandas</span>
+                        <span>Scikit-learn</span>
+                        <span>ML Pipeline</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LEADERSHIP -->
+        <section id="leadership" class="card">
+            <h2>Leadership & Volunteering</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Member, BIT Club</h3>
+                    <p><strong>University of Cincinnati · Aug 2023 - Present</strong></p>
+                    <ul>
+                        <li>Helped organize Capture the Flag (CTF) competitions for 100+ students as part of a team.</li>
+                        <li>Led workshops on threat analysis and introduced peers to Python, Java, and JavaScript.</li>
+                    </ul>
+                </div>
+                <div class="project-card">
+                    <h3>Marketing & IT Volunteer</h3>
+                    <p><strong>Women Empowerment & Multi-Purpose Society · Feb 2022 - Jun 2022</strong></p>
+                    <ul>
+                        <li>Designed and developed an SEO-friendly website using HTML, CSS, and JavaScript.</li>
+                        <li>Created digital campaigns, presentations, and animated videos to support outreach.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section id="education" class="card">
+            <h2>Education</h2>
+            <div class="education-item">
+                <h3>Northern Kentucky University, Highland Heights, KY</h3>
+                <p><strong>B.Sc. in Computer Information Technology</strong></p>
+                <p>Minor: Computer Science</p>
+                <p>GPA: 3.5 / 4.0</p>
+                <p>Aug 2022 - May 2026</p>
+            </div>
+        </section>
+
+        <!-- DATA DEMO -->
+        <section id="data-demo" class="card">
+            <h2>Data Science in Action</h2>
+            <p>Explore this interactive visualization demonstrating data analysis concepts. Switch chart types and datasets to see how relationships between variables change.</p>
+            
+            <div class="data-viz-controls">
+                <button id="scatter-btn">Scatter Plot</button>
+                <button id="bar-btn">Bar Chart</button>
+                <button id="line-btn">Line Graph</button>
+                <select id="dataset-select">
+                    <option value="random">Random Data</option>
+                    <option value="linear">Linear Relationship</option>
+                    <option value="quadratic">Quadratic Relationship</option>
+                </select>
+            </div>
+            
+            <div id="data-viz"></div>
+            
+            <div class="data-insights">
+                <h3>Key Data Insights</h3>
+                <div id="insights-container"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Pranjal Pokharel</p>
+            <div class="social-links">
+                <a href="mailto:pokharelpranjal15@gmail.com">Email</a>
+                <!-- Replace these with your real links when ready -->
+                <a href="https://github.com/" target="_blank">GitHub</a>
+                <a href="https://linkedin.com/" target="_blank">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
